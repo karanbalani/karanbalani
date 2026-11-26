@@ -6,22 +6,22 @@
 
 | Metric | All Time | Last 365 Days |
 | --- | --- | --- |
-| 🔥 Captured commits | 3,463 | 2,733 |
+| 🔥 Captured commits | 3,790 | 3,055 |
 | 📝 Captured issues | 61 | 40 |
-| 🔀 Captured PRs | 472 | 389 |
-| 👀 PR reviews | 575 | 568 |
-| 🎉 Total contributions | 8,548 (**4,757 Private/Restricted**) | 3,072 (**150 Private/Restricted**) |
-| ➕ Lines added | 1,395,068 | 419,123 |
-| ➖ Lines removed | 284,176 | 160,894 |
-| 📦 Known repos | 125 | 52 |
+| 🔀 Captured PRs | 564 | 473 |
+| 👀 PR reviews | 680 | 673 |
+| 🎉 Total contributions | 9,148 (**4,757 Private/Restricted**) | 3,672 (**150 Private/Restricted**) |
+| ➕ Lines added | 1,535,620 | 558,895 |
+| ➖ Lines removed | 290,483 | 167,003 |
+| 📦 Known repos | 129 | 56 |
 | ⭐️ Owned stars | 47 | 3 |
 
 ## 🏢 Organization Snapshot
 
 | Org | Coverage | Commits | PRs | Lines |
 | --- | --- | --- | --- | --- |
-| [SigNoz](https://signoz.io/) | 14 repos | 76 | 142 | ![+22,791](https://img.shields.io/static/v1?style=flat-square&label=&message=%2B22,791&color=brightgreen) ![-4,276](https://img.shields.io/static/v1?style=flat-square&label=&message=-4,276&color=red) |
-| [Keychain](https://www.keychain.com/) | 21 repos | 331 | 81 | ![+91,564](https://img.shields.io/static/v1?style=flat-square&label=&message=%2B91,564&color=brightgreen) ![-12,221](https://img.shields.io/static/v1?style=flat-square&label=&message=-12,221&color=red) |
+| [SigNoz](https://signoz.io/) | 14 repos | 71 | 134 | ![+22,011](https://img.shields.io/static/v1?style=flat-square&label=&message=%2B22,011&color=brightgreen) ![-4,078](https://img.shields.io/static/v1?style=flat-square&label=&message=-4,078&color=red) |
+| [Keychain](https://www.keychain.com/) | 25 repos | 558 | 173 | ![+232,116](https://img.shields.io/static/v1?style=flat-square&label=&message=%2B232,116&color=brightgreen) ![-18,528](https://img.shields.io/static/v1?style=flat-square&label=&message=-18,528&color=red) |
 | [ClackHouse](https://clack.house) | 6 repos | 172 | 35 | ![+79,756](https://img.shields.io/static/v1?style=flat-square&label=&message=%2B79,756&color=brightgreen) ![-9,073](https://img.shields.io/static/v1?style=flat-square&label=&message=-9,073&color=red) |
 
 ## 🚀 Most Active Public Projects (Last 365 Days)
@@ -30,7 +30,7 @@
 📦 [karanbalani/shiplog-site](https://github.com/karanbalani/shiplog-site) - 🔥 5 commits, ![+5,683](https://img.shields.io/static/v1?style=flat-square&label=&message=%2B5,683&color=brightgreen) ![-386](https://img.shields.io/static/v1?style=flat-square&label=&message=-386&color=red)  
 📦 [SigNoz/signoz.io](https://github.com/SigNoz/signoz.io) - 🔥 5 commits, ![+995](https://img.shields.io/static/v1?style=flat-square&label=&message=%2B995&color=brightgreen) ![-194](https://img.shields.io/static/v1?style=flat-square&label=&message=-194&color=red)  
 📦 [ClackHouse/stacks](https://github.com/ClackHouse/stacks) - 🔥 4 commits, ![+3,935](https://img.shields.io/static/v1?style=flat-square&label=&message=%2B3,935&color=brightgreen) ![-48](https://img.shields.io/static/v1?style=flat-square&label=&message=-48&color=red)  
-📦 [SigNoz/signoz](https://github.com/SigNoz/signoz) - 🔥 39 commits, ![+16,812](https://img.shields.io/static/v1?style=flat-square&label=&message=%2B16,812&color=brightgreen) ![-3,721](https://img.shields.io/static/v1?style=flat-square&label=&message=-3,721&color=red)  
+📦 [SigNoz/signoz](https://github.com/SigNoz/signoz) - 🔥 34 commits, ![+16,032](https://img.shields.io/static/v1?style=flat-square&label=&message=%2B16,032&color=brightgreen) ![-3,523](https://img.shields.io/static/v1?style=flat-square&label=&message=-3,523&color=red)  
 📦 [SigNoz/signoz-otel-collector](https://github.com/SigNoz/signoz-otel-collector) - 🔥 3 commits, ![+102](https://img.shields.io/static/v1?style=flat-square&label=&message=%2B102&color=brightgreen) ![-28](https://img.shields.io/static/v1?style=flat-square&label=&message=-28&color=red)  
 📦 [karanbalani/retsu](https://github.com/karanbalani/retsu) - 🔥 208 commits, ![+104,536](https://img.shields.io/static/v1?style=flat-square&label=&message=%2B104,536&color=brightgreen) ![-41,756](https://img.shields.io/static/v1?style=flat-square&label=&message=-41,756&color=red)  
 📦 [ClackHouse/website](https://github.com/ClackHouse/website) - 🔥 10 commits, ![+17,010](https://img.shields.io/static/v1?style=flat-square&label=&message=%2B17,010&color=brightgreen) ![-580](https://img.shields.io/static/v1?style=flat-square&label=&message=-580&color=red)  
