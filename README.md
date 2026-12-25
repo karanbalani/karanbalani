@@ -6,13 +6,13 @@
 
 | Metric | All Time | Last 365 Days |
 | --- | --- | --- |
-| 🔥 Captured commits | 5,261 | 4,519 |
+| 🔥 Captured commits | 5,292 | 4,550 |
 | 📝 Captured issues | 61 | 34 |
-| 🔀 Captured PRs | 800 | 700 |
-| 👀 PR reviews | 863 | 854 |
-| 🎉 Total contributions | 10,719 (**4,757 Private/Restricted**) | 5,243 (**150 Private/Restricted**) |
-| ➕ Lines added | 3,522,432 | 2,545,369 |
-| ➖ Lines removed | 392,101 | 268,463 |
+| 🔀 Captured PRs | 801 | 701 |
+| 👀 PR reviews | 873 | 864 |
+| 🎉 Total contributions | 10,777 (**4,757 Private/Restricted**) | 5,301 (**150 Private/Restricted**) |
+| ➕ Lines added | 3,523,656 | 2,546,593 |
+| ➖ Lines removed | 392,224 | 268,586 |
 | 📦 Known repos | 130 | 57 |
 | ⭐️ Owned stars | 47 | 3 |
 
@@ -22,7 +22,7 @@
 | --- | --- | --- | --- | --- |
 | [SigNoz](https://signoz.io/) | 14 repos | 64 | 125 | ![+21,673](https://img.shields.io/static/v1?style=flat-square&label=&message=%2B21,673&color=brightgreen) ![-3,920](https://img.shields.io/static/v1?style=flat-square&label=&message=-3,920&color=red) |
 | [ClackHouse](https://clack.house) | 6 repos | 172 | 35 | ![+79,756](https://img.shields.io/static/v1?style=flat-square&label=&message=%2B79,756&color=brightgreen) ![-9,073](https://img.shields.io/static/v1?style=flat-square&label=&message=-9,073&color=red) |
-| [Keychain](https://www.keychain.com/) | 26 repos | 1,789 | 409 | ![+2,218,764](https://img.shields.io/static/v1?style=flat-square&label=&message=%2B2,218,764&color=brightgreen) ![-119,982](https://img.shields.io/static/v1?style=flat-square&label=&message=-119,982&color=red) |
+| [Keychain](https://www.keychain.com/) | 26 repos | 1,790 | 410 | ![+2,219,980](https://img.shields.io/static/v1?style=flat-square&label=&message=%2B2,219,980&color=brightgreen) ![-120,097](https://img.shields.io/static/v1?style=flat-square&label=&message=-120,097&color=red) |
 
 ## 🚀 Most Active Public Projects (Last 365 Days)
 
