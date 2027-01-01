@@ -6,13 +6,13 @@
 
 | Metric | All Time | Last 365 Days |
 | --- | --- | --- |
-| 🔥 Captured commits | 5,374 | 4,631 |
+| 🔥 Captured commits | 5,412 | 4,668 |
 | 📝 Captured issues | 61 | 33 |
-| 🔀 Captured PRs | 802 | 702 |
+| 🔀 Captured PRs | 804 | 704 |
 | 👀 PR reviews | 873 | 856 |
-| 🎉 Total contributions | 10,835 (**4,757 Private/Restricted**) | 5,359 (**150 Private/Restricted**) |
-| ➕ Lines added | 3,523,680 | 2,545,399 |
-| ➖ Lines removed | 392,248 | 268,583 |
+| 🎉 Total contributions | 15,424 (**4,777 Private/Restricted**) | 9,948 (**170 Private/Restricted**) |
+| ➕ Lines added | 3,525,087 | 2,546,795 |
+| ➖ Lines removed | 392,315 | 268,638 |
 | 📦 Known repos | 131 | 58 |
 | ⭐️ Owned stars | 47 | 3 |
 
